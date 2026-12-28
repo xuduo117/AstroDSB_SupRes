@@ -2,12 +2,34 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the paper and the archived code."
 title: "AstroDSB_SupRes: Diffusion Schrodinger Bridge super-resolution code (0910 model)"
 version: 1.0.0
-# doi: 10.5281/zenodo.FILL_IN   (add after the Zenodo release, then tag a new patch version if wanted)
+doi: 10.5281/zenodo.24014987
+date-released: 2026-11-06
 repository-code: "https://github.com/xuduo117/AstroDSB_SupRes"
-# license: fill in after the licence decision (the NVIDIA Source Code License has no SPDX id;
-# leave this key out in that case and keep LICENSE in the repository)
+# The NVIDIA Source Code License for I2SB has no SPDX id, so the licence is linked, not named.
+license-url: "https://github.com/xuduo117/AstroDSB_SupRes/blob/main/LICENSE"
 authors:
   - family-names: Xu
     given-names: Duo
     orcid: "https://orcid.org/0000-0001-6216-8931"
     affiliation: "Canadian Institute for Theoretical Astrophysics, University of Toronto"
+preferred-citation:
+  type: article
+  title: "Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys"
+  journal: "The Astrophysical Journal"
+  status: in-press
+  authors:
+    - family-names: Xu
+      given-names: Duo
+      orcid: "https://orcid.org/0000-0001-6216-8931"
+    - family-names: Guan
+      given-names: Yilun
+      orcid: "https://orcid.org/0000-0002-1697-3080"
+    - family-names: Martin
+      given-names: Peter G.
+      orcid: "https://orcid.org/0000-0002-5236-3896"
+    - family-names: Speagle
+      given-names: Joshua S.
+      orcid: "https://orcid.org/0000-0003-2573-9832"
+    - family-names: Zhu
+      given-names: Ye
+      orcid: "https://orcid.org/0000-0003-0774-9375"

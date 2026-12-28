@@ -3,12 +3,21 @@
 Super-resolution of astronomical maps with a Diffusion Schrödinger Bridge trained only on
 simulations. This repository holds the model, training and inference code of the 0910 model used in
 "Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys"
-(D. Xu et al., ApJ, manuscript AAS81737).
+(D. Xu et al., accepted for publication in ApJ).
 
-* The `v1.0.0` release of this repository is archived on Zenodo (software record).
+* The `v1.0.0` release of this repository is archived on Zenodo as a software record,
+  [doi:10.5281/zenodo.24014987](https://doi.org/10.5281/zenodo.24014987).
 * The trained weights (epoch 9101), the analysis scripts that produce the paper's figures and
-  tables, and the released maps are in a separate Zenodo record,
-  [doi:10.5281/zenodo.24013546](https://doi.org/10.5281/zenodo.24013546).
+  tables, and the released maps are in a separate Zenodo data record. Its concept DOI,
+  [doi:10.5281/zenodo.24013545](https://doi.org/10.5281/zenodo.24013545), always resolves to the
+  latest version. The paper cites two versions.
+  * Version 2, [doi:10.5281/zenodo.24337658](https://doi.org/10.5281/zenodo.24337658), holds the
+    Planck 217 GHz reconstructions on the full-sky HEALPix N_side = 8192 grid and the equatorial CAR
+    grid, with their validity masks and local rms maps, together with the Spider-1 and registered
+    M83 reconstructions.
+  * Version 3, [doi:10.5281/zenodo.25363521](https://doi.org/10.5281/zenodo.25363521), adds the
+    857 GHz, 545 GHz, 353 GHz and tau_dust full-sky reconstructions with their validity masks and
+    local rms maps, together with PNG previews of every map and mask.
 
 ## Layout
 
@@ -43,7 +52,8 @@ Versions are those used for the paper (Python 3.13.2). `tools/` also needs `astr
 
 ## Weights
 
-Download `AstroDSB_0910_epoch9101_weights.pt` from the Zenodo data record and place it where the
+Download `AstroDSB_0910_epoch9101_weights.pt` from the Zenodo data record (the file is the same in
+every version, md5 `2a22b41ffa5215518fcc4fa49bde6484`) and place it where the
 configuration expects the checkpoint, `results/astro_supres_dsb_0910/latest.pt`
 (`experiment.base_log_dir` / `experiment.name` in `configs/SuperRes_dsb_0910.yaml`). The file holds
 `model_state` (raw weights, used by `inference_chunks.py` and `inference_npy.py`), `ema_state`
@@ -81,4 +91,11 @@ only. Parts of `core/` keep the MIT notice of openai/guided-diffusion (`LICENSE_
 
 ## Citation
 
-Please cite the paper and the archived code (`CITATION.cff`).
+If you use this code, please cite the paper and the archived code (`CITATION.cff`).
+
+* D. Xu, Y. Guan, P. G. Martin, J. S. Speagle and Y. Zhu, "Astro-DSB: Physics-Informed Generative
+  Super-Resolution for Astronomical Imaging Surveys", accepted for publication in ApJ.
+* D. Xu, AstroDSB_SupRes v1.0.0, Zenodo,
+  [doi:10.5281/zenodo.24014987](https://doi.org/10.5281/zenodo.24014987).
+
+If you use the released maps or weights, please also cite the version of the data record you used.
