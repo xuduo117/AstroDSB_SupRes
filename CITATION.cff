@@ -17,6 +17,11 @@ preferred-citation:
   title: "Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys"
   journal: "The Astrophysical Journal"
   status: in-press
+  url: "https://arxiv.org/abs/2612.45008"
+  identifiers:
+    - type: doi
+      value: 10.48550/arXiv.2612.45008
+      description: "arXiv preprint"
   authors:
     - family-names: Xu
       given-names: Duo

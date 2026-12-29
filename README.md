@@ -3,7 +3,7 @@
 Super-resolution of astronomical maps with a Diffusion Schrödinger Bridge trained only on
 simulations. This repository holds the model, training and inference code of the 0910 model used in
 "Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys"
-(D. Xu et al., accepted for publication in ApJ).
+(D. Xu et al., accepted for publication in ApJ, [arXiv:2612.45008](https://arxiv.org/abs/2612.45008)).
 
 * The `v1.0.0` release of this repository is archived on Zenodo as a software record,
   [doi:10.5281/zenodo.24014987](https://doi.org/10.5281/zenodo.24014987).
@@ -94,7 +94,8 @@ only. Parts of `core/` keep the MIT notice of openai/guided-diffusion (`LICENSE_
 If you use this code, please cite the paper and the archived code (`CITATION.cff`).
 
 * D. Xu, Y. Guan, P. G. Martin, J. S. Speagle and Y. Zhu, "Astro-DSB: Physics-Informed Generative
-  Super-Resolution for Astronomical Imaging Surveys", accepted for publication in ApJ.
+  Super-Resolution for Astronomical Imaging Surveys", accepted for publication in ApJ,
+  [arXiv:2612.45008](https://arxiv.org/abs/2612.45008).
 * D. Xu, AstroDSB_SupRes v1.0.0, Zenodo,
   [doi:10.5281/zenodo.24014987](https://doi.org/10.5281/zenodo.24014987).
 
